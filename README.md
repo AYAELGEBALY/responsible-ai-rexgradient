@@ -23,7 +23,7 @@ X-ray reports.
 | Week | What you do | Instructions |
 |------|-------------|--------------|
 | 1 | Measure what a report representation contains: the diseases we care about, and what else | [week1/README.md](week1/README.md) |
-| 2 | To be announced | [week2/README.md](week2/README.md) |
+| 2 | Change the input on purpose and test whether the model reacts the way it should | [week2/README.md](week2/README.md) |
 | 3 | To be announced | [week3/README.md](week3/README.md) |
 
 As in the previous projects, the submission is a poster. Keep the results and figures

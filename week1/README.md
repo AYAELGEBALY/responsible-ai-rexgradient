@@ -130,7 +130,10 @@ step 4:
 ## Step 6: interpret
 
 What does the probe find that the UMAP picture does not show, or the other way round?
-Where do TF-IDF and BioClinicalBERT differ, and why? What could the presence of the
+
+Where do TF-IDF and BioClinicalBERT differ, and why? 
+
+What could the presence of the
 metadata you found mean for a model built on this representation?
 
 ## Nice to have: one deeper look
